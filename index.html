@@ -1,0 +1,153 @@
+---
+nav: home
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alan B Joseph | Software Engineer</title>
+  <meta name="description" content="Minimal portfolio for Alan B Joseph, Software Engineer and Digital Transformation practitioner.">
+  <link rel="canonical" href="https://alanbjoseph.github.io/">
+  <meta name="theme-color" content="#111315" data-dynamic-theme>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Alan B Joseph | Software Engineer">
+  <meta property="og:description" content="Minimal portfolio for Alan B Joseph, Software Engineer and Digital Transformation practitioner.">
+  <meta property="og:url" content="https://alanbjoseph.github.io/">
+  <meta property="og:image" content="https://alanbjoseph.github.io/assets/images/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Alan B Joseph | Software Engineer">
+  <meta name="twitter:description" content="Minimal portfolio for Alan B Joseph, Software Engineer and Digital Transformation practitioner.">
+  <meta name="twitter:image" content="https://alanbjoseph.github.io/assets/images/og-image.png">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <script>
+    (function () {
+      var themeKey = 'portfolio-theme';
+      var fallbackTheme = 'dark';
+      var themeColorMeta = document.querySelector('meta[name="theme-color"][data-dynamic-theme]');
+      try {
+        var storedTheme = localStorage.getItem(themeKey);
+        var prefersLight = typeof window.matchMedia === 'function' && window.matchMedia('(prefers-color-scheme: light)').matches;
+        var resolvedTheme = storedTheme === 'light' || storedTheme === 'dark' ? storedTheme : prefersLight ? 'light' : fallbackTheme;
+        document.documentElement.setAttribute('data-theme', resolvedTheme);
+        if (themeColorMeta) {
+          themeColorMeta.setAttribute('content', resolvedTheme === 'light' ? '#f4f6f8' : '#111315');
+        }
+      } catch (error) {
+        document.documentElement.setAttribute('data-theme', fallbackTheme);
+        if (themeColorMeta) {
+          themeColorMeta.setAttribute('content', '#111315');
+        }
+      }
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" href="https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2" as="font" type="font/woff2" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfilePage",
+      "url": "https://alanbjoseph.github.io/",
+      "name": "Alan B Joseph | Software Engineer",
+      "mainEntity": {
+        "@type": "Person",
+        "name": "Alan B Joseph",
+        "jobTitle": "Software Engineer",
+        "description": "Software Engineer and Digital Transformation practitioner.",
+        "url": "https://alanbjoseph.github.io/",
+        "email": "mailto:alanbj4258@gmail.com",
+        "sameAs": [
+          "https://github.com/alanbjoseph"
+        ]
+      }
+    }
+  </script>
+</head>
+<body class="page-transition">
+  {% include header.html %}
+
+  <main id="main-content">
+    <section class="hero-section d-flex align-items-center">
+      <div class="container">
+        <div class="row align-items-center gy-5">
+          <div class="col-lg-7 text-center text-lg-start">
+            <p class="eyebrow reveal">Software Engineer / Digital Transformation</p>
+            <h1 class="display-4 fw-semibold reveal">Building modern software with clarity and intent.</h1>
+            <p class="lead text-secondary mt-3 reveal">I design and build products that improve operations, unlock better decisions, and scale with confidence.</p>
+            <div class="mt-4 reveal">
+              <a class="btn btn-primary btn-lg" href="projects.html">View Projects</a>
+            </div>
+          </div>
+          <div class="col-lg-5 d-none d-lg-block reveal">
+            <img src="assets/images/hero-illustration.svg" class="img-fluid rounded-4 surface-img" alt="Abstract geometric illustration">
+          </div>
+        </div>
+      </div>
+      <a href="#intro" class="scroll-indicator" aria-label="Scroll to introduction">
+        <span class="scroll-indicator__dot"></span>
+      </a>
+    </section>
+
+    <section id="intro" class="section-block section-muted">
+      <div class="container text-center">
+        <h2 class="h3 reveal">Practical engineering, measurable outcomes</h2>
+        <p class="mx-auto text-secondary reveal section-copy">From internal platforms to customer-facing apps, I focus on robust architecture, thoughtful UX, and accessible implementation.</p>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="container">
+        <div class="d-flex align-items-end justify-content-between flex-wrap gap-3 mb-4">
+          <div>
+            <h2 class="h3 mb-1 reveal">Selected Work</h2>
+            <p class="text-secondary mb-0 reveal">A small sample of recent projects.</p>
+          </div>
+          <a href="projects.html" class="link-subtle reveal">See all projects</a>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="card project-card h-100">
+              <img src="assets/images/project-1.svg" class="card-img-top" alt="Project card visual" loading="lazy" decoding="async">
+              <div class="card-body">
+                <h3 class="h5 card-title">Operations Insight Hub</h3>
+                <p class="card-text text-secondary">Unified reporting and workflow engine for multi-department teams.</p>
+                <p class="small mb-0">Stack: TypeScript, Node.js, PostgreSQL</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="card project-card h-100">
+              <img src="assets/images/project-2.svg" class="card-img-top" alt="Project card visual" loading="lazy" decoding="async">
+              <div class="card-body">
+                <h3 class="h5 card-title">Service Modernization</h3>
+                <p class="card-text text-secondary">Incremental migration from legacy monolith to resilient services.</p>
+                <p class="small mb-0">Stack: Python, FastAPI, Redis</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="card project-card h-100">
+              <img src="assets/images/project-3.svg" class="card-img-top" alt="Project card visual" loading="lazy" decoding="async">
+              <div class="card-body">
+                <h3 class="h5 card-title">Design System Rollout</h3>
+                <p class="card-text text-secondary">Accessible component library with governance for fast delivery.</p>
+                <p class="small mb-0">Stack: HTML, CSS, Bootstrap, JS</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  {% include footer.html %}
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

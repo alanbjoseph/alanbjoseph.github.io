@@ -1,0 +1,27 @@
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header sticky-top">
+  <nav class="navbar navbar-expand-lg navbar-dark nav-surface">
+    <div class="container">
+      <a class="navbar-brand fw-semibold" href="{{ '/' | relative_url }}">{% if page.nav == 'home' %}Home · Alan B Joseph{% else %}Alan B Joseph{% endif %}</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#siteNav" aria-controls="siteNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="siteNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link{% if page.nav == 'about' %} active{% endif %}"{% if page.nav == 'about' %} aria-current="page"{% endif %} href="{{ '/about.html' | relative_url }}">About</a></li>
+          <li class="nav-item"><a class="nav-link{% if page.nav == 'projects' %} active{% endif %}"{% if page.nav == 'projects' %} aria-current="page"{% endif %} href="{{ '/projects.html' | relative_url }}">Projects</a></li>
+          <li class="nav-item"><a class="nav-link{% if page.nav == 'writing' %} active{% endif %}"{% if page.nav == 'writing' %} aria-current="page"{% endif %} href="{{ '/blog/' | relative_url }}">Writing</a></li>
+          <li class="nav-item"><a class="nav-link{% if page.nav == 'contact' %} active{% endif %}"{% if page.nav == 'contact' %} aria-current="page"{% endif %} href="{{ '/contact.html' | relative_url }}">Contact</a></li>
+          <li class="nav-item"><a class="nav-link{% if page.nav == 'resume' %} active{% endif %}"{% if page.nav == 'resume' %} aria-current="page"{% endif %} href="{{ '/resume.html' | relative_url }}">Resume</a></li>
+          <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+            <button class="theme-toggle" type="button" aria-label="Switch theme" title="Switch theme" aria-pressed="false">
+              <span class="theme-toggle__icon theme-toggle__icon--sun" aria-hidden="true">☀</span>
+              <span class="theme-toggle__icon theme-toggle__icon--moon" aria-hidden="true">☾</span>
+              <span class="visually-hidden">Toggle color theme</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
